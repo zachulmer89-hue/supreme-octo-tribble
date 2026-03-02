@@ -1,0 +1,43 @@
+{
+  "semantic": {
+    "color": {
+      "background": {
+        "primary":   { "value": "{color.white.DEFAULT}", "type": "color", "description": "Main page background" },
+        "secondary": { "value": "{color.white.100}",     "type": "color", "description": "Subtle section background" },
+        "inverse":   { "value": "{color.black.DEFAULT}", "type": "color", "description": "Dark / inverted section" },
+        "elevated":  { "value": "{color.white.200}",     "type": "color", "description": "Card / panel surface" }
+      },
+      "text": {
+        "primary":     { "value": "{color.black.900}",    "type": "color", "description": "Body copy, primary text" },
+        "secondary":   { "value": "{color.gray.600}",     "type": "color", "description": "Muted / supporting text" },
+        "tertiary":    { "value": "{color.gray.400}",     "type": "color", "description": "Placeholder / disabled" },
+        "on-dark":     { "value": "{color.white.DEFAULT}","type": "color", "description": "Text on dark backgrounds" },
+        "on-dark-muted": { "value": "{color.gray.300}",  "type": "color", "description": "Muted text on dark bg" },
+        "link":        { "value": "{color.black.DEFAULT}","type": "color", "description": "Links – inherits brand black" },
+        "link-hover":  { "value": "{color.gray.600}",    "type": "color", "description": "Link hover state" }
+      },
+      "border": {
+        "subtle":  { "value": "{color.gray.100}", "type": "color", "description": "Hairline / dividers" },
+        "DEFAULT": { "value": "{color.gray.200}", "type": "color", "description": "Standard border" },
+        "strong":  { "value": "{color.gray.700}", "type": "color", "description": "High-emphasis border" },
+        "inverse": { "value": "{color.white.DEFAULT}", "type": "color", "description": "Border on dark bg" }
+      },
+      "interactive": {
+        "primary":        { "value": "{color.black.DEFAULT}", "type": "color", "description": "CTA / primary button bg" },
+        "primary-hover":  { "value": "{color.black.800}",     "type": "color" },
+        "primary-text":   { "value": "{color.white.DEFAULT}", "type": "color", "description": "Text on primary CTA" },
+        "secondary":      { "value": "{color.white.DEFAULT}", "type": "color", "description": "Ghost / secondary button bg" },
+        "secondary-text": { "value": "{color.black.DEFAULT}", "type": "color" },
+        "secondary-border":{ "value": "{color.black.DEFAULT}", "type": "color" },
+        "disabled-bg":    { "value": "{color.gray.100}", "type": "color" },
+        "disabled-text":  { "value": "{color.gray.300}", "type": "color" }
+      },
+      "status": {
+        "error":   { "value": "{color.accent.red}",   "type": "color" },
+        "warning": { "value": "{color.accent.amber}", "type": "color" },
+        "success": { "value": "{color.accent.green}", "type": "color" },
+        "info":    { "value": "{color.accent.blue}",  "type": "color" }
+      }
+    }
+  }
+}

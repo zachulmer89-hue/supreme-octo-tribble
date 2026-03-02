@@ -1,0 +1,33 @@
+{
+  "color": {
+    "black": {
+      "DEFAULT": { "value": "#000000", "type": "color", "description": "Pure black – primary brand color" },
+      "900":    { "value": "#0A0A0A", "type": "color", "description": "Near-black for body text" },
+      "800":    { "value": "#1A1A1A", "type": "color", "description": "Dark backgrounds" },
+      "700":    { "value": "#2A2A2A", "type": "color", "description": "Elevated dark surface" },
+      "600":    { "value": "#3D3D3D", "type": "color", "description": "Muted dark" }
+    },
+    "white": {
+      "DEFAULT": { "value": "#FFFFFF", "type": "color", "description": "Pure white – primary background" },
+      "100":    { "value": "#FAFAFA", "type": "color", "description": "Off-white background" },
+      "200":    { "value": "#F5F5F5", "type": "color", "description": "Subtle warm white" }
+    },
+    "gray": {
+      "100": { "value": "#EDEDED", "type": "color", "description": "Border / divider light" },
+      "200": { "value": "#D9D9D9", "type": "color", "description": "Placeholder / disabled" },
+      "300": { "value": "#BFBFBF", "type": "color", "description": "Muted text" },
+      "400": { "value": "#9E9E9E", "type": "color", "description": "Secondary text" },
+      "500": { "value": "#757575", "type": "color", "description": "Mid gray" },
+      "600": { "value": "#616161", "type": "color", "description": "Body text subdued" },
+      "700": { "value": "#424242", "type": "color", "description": "Strong body text" },
+      "800": { "value": "#212121", "type": "color", "description": "High-emphasis text" }
+    },
+    "accent": {
+      "red":    { "value": "#E8000D", "type": "color", "description": "Alert / error / bold accent" },
+      "amber":  { "value": "#F5A623", "type": "color", "description": "Warning / warm highlight" },
+      "green":  { "value": "#00C853", "type": "color", "description": "Success / positive" },
+      "blue":   { "value": "#0066FF", "type": "color", "description": "Link / informational" }
+    },
+    "transparent": { "value": "transparent", "type": "color" }
+  }
+}

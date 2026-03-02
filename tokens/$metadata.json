@@ -1,0 +1,14 @@
+{
+  "tokenSetOrder": [
+    "base/colors",
+    "base/typography",
+    "base/spacing",
+    "base/effects",
+    "semantic/colors",
+    "semantic/typography",
+    "component/button",
+    "component/card",
+    "component/navigation",
+    "component/hero"
+  ]
+}

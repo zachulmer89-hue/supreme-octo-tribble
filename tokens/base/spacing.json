@@ -1,0 +1,46 @@
+{
+  "spacing": {
+    "0":   { "value": "0px",    "type": "spacing" },
+    "px":  { "value": "1px",    "type": "spacing" },
+    "0.5": { "value": "2px",    "type": "spacing" },
+    "1":   { "value": "4px",    "type": "spacing" },
+    "1.5": { "value": "6px",    "type": "spacing" },
+    "2":   { "value": "8px",    "type": "spacing" },
+    "2.5": { "value": "10px",   "type": "spacing" },
+    "3":   { "value": "12px",   "type": "spacing" },
+    "4":   { "value": "16px",   "type": "spacing" },
+    "5":   { "value": "20px",   "type": "spacing" },
+    "6":   { "value": "24px",   "type": "spacing" },
+    "7":   { "value": "28px",   "type": "spacing" },
+    "8":   { "value": "32px",   "type": "spacing" },
+    "10":  { "value": "40px",   "type": "spacing" },
+    "12":  { "value": "48px",   "type": "spacing" },
+    "14":  { "value": "56px",   "type": "spacing" },
+    "16":  { "value": "64px",   "type": "spacing" },
+    "20":  { "value": "80px",   "type": "spacing" },
+    "24":  { "value": "96px",   "type": "spacing" },
+    "28":  { "value": "112px",  "type": "spacing" },
+    "32":  { "value": "128px",  "type": "spacing" },
+    "40":  { "value": "160px",  "type": "spacing" },
+    "48":  { "value": "192px",  "type": "spacing" },
+    "56":  { "value": "224px",  "type": "spacing" },
+    "64":  { "value": "256px",  "type": "spacing" }
+  },
+  "container": {
+    "sm":  { "value": "640px",  "type": "sizing", "description": "Small breakpoint container" },
+    "md":  { "value": "768px",  "type": "sizing", "description": "Medium breakpoint container" },
+    "lg":  { "value": "1024px", "type": "sizing", "description": "Large breakpoint container" },
+    "xl":  { "value": "1280px", "type": "sizing", "description": "XL breakpoint container" },
+    "2xl": { "value": "1440px", "type": "sizing", "description": "2XL – AKQA site max width" },
+    "3xl": { "value": "1920px", "type": "sizing", "description": "Full HD max" }
+  },
+  "grid": {
+    "columns":      { "value": "12",   "type": "other", "description": "Grid column count" },
+    "gutter-sm":    { "value": "16px", "type": "spacing", "description": "Gutter – mobile" },
+    "gutter-md":    { "value": "24px", "type": "spacing", "description": "Gutter – tablet" },
+    "gutter-lg":    { "value": "32px", "type": "spacing", "description": "Gutter – desktop" },
+    "margin-sm":    { "value": "16px", "type": "spacing", "description": "Page margin – mobile" },
+    "margin-md":    { "value": "40px", "type": "spacing", "description": "Page margin – tablet" },
+    "margin-lg":    { "value": "80px", "type": "spacing", "description": "Page margin – desktop" }
+  }
+}

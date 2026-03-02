@@ -1,0 +1,65 @@
+{
+  "border": {
+    "radius": {
+      "none":  { "value": "0px",    "type": "borderRadius" },
+      "sm":    { "value": "2px",    "type": "borderRadius" },
+      "DEFAULT": { "value": "4px",  "type": "borderRadius" },
+      "md":    { "value": "6px",    "type": "borderRadius" },
+      "lg":    { "value": "8px",    "type": "borderRadius" },
+      "xl":    { "value": "12px",   "type": "borderRadius" },
+      "2xl":   { "value": "16px",   "type": "borderRadius" },
+      "full":  { "value": "9999px", "type": "borderRadius", "description": "Pill / circle" }
+    },
+    "width": {
+      "0":   { "value": "0px", "type": "borderWidth" },
+      "1":   { "value": "1px", "type": "borderWidth" },
+      "2":   { "value": "2px", "type": "borderWidth" },
+      "4":   { "value": "4px", "type": "borderWidth" }
+    }
+  },
+  "shadow": {
+    "none":  { "value": "none", "type": "boxShadow" },
+    "sm":    { "value": "0 1px 2px 0 rgba(0,0,0,0.08)", "type": "boxShadow" },
+    "DEFAULT": { "value": "0 2px 8px 0 rgba(0,0,0,0.10)", "type": "boxShadow" },
+    "md":    { "value": "0 4px 16px 0 rgba(0,0,0,0.12)", "type": "boxShadow" },
+    "lg":    { "value": "0 8px 32px 0 rgba(0,0,0,0.14)", "type": "boxShadow" },
+    "xl":    { "value": "0 16px 48px 0 rgba(0,0,0,0.18)", "type": "boxShadow" },
+    "2xl":   { "value": "0 24px 64px 0 rgba(0,0,0,0.22)", "type": "boxShadow" },
+    "inner": { "value": "inset 0 2px 4px 0 rgba(0,0,0,0.08)", "type": "boxShadow" }
+  },
+  "opacity": {
+    "0":   { "value": "0",    "type": "opacity" },
+    "10":  { "value": "0.10", "type": "opacity" },
+    "20":  { "value": "0.20", "type": "opacity" },
+    "40":  { "value": "0.40", "type": "opacity" },
+    "50":  { "value": "0.50", "type": "opacity" },
+    "60":  { "value": "0.60", "type": "opacity" },
+    "80":  { "value": "0.80", "type": "opacity" },
+    "100": { "value": "1",    "type": "opacity" }
+  },
+  "zIndex": {
+    "base":    { "value": "0",    "type": "other" },
+    "raised":  { "value": "10",   "type": "other" },
+    "dropdown":{ "value": "100",  "type": "other" },
+    "sticky":  { "value": "200",  "type": "other" },
+    "overlay": { "value": "300",  "type": "other" },
+    "modal":   { "value": "400",  "type": "other" },
+    "toast":   { "value": "500",  "type": "other" },
+    "tooltip": { "value": "600",  "type": "other" }
+  },
+  "duration": {
+    "instant":  { "value": "0ms",   "type": "other" },
+    "fast":     { "value": "100ms", "type": "other" },
+    "normal":   { "value": "200ms", "type": "other" },
+    "slow":     { "value": "300ms", "type": "other" },
+    "slower":   { "value": "500ms", "type": "other" },
+    "slowest":  { "value": "800ms", "type": "other" }
+  },
+  "easing": {
+    "DEFAULT":    { "value": "cubic-bezier(0.4, 0, 0.2, 1)", "type": "other", "description": "Standard ease-in-out" },
+    "in":         { "value": "cubic-bezier(0.4, 0, 1, 1)",   "type": "other" },
+    "out":        { "value": "cubic-bezier(0, 0, 0.2, 1)",   "type": "other" },
+    "linear":     { "value": "linear",                         "type": "other" },
+    "sharp":      { "value": "cubic-bezier(0.25, 0.1, 0.25, 1)", "type": "other", "description": "AKQA sharp, editorial motion" }
+  }
+}

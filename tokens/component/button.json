@@ -1,0 +1,61 @@
+{
+  "component": {
+    "button": {
+      "primary": {
+        "background":       { "value": "{semantic.color.interactive.primary}",      "type": "color" },
+        "background-hover": { "value": "{semantic.color.interactive.primary-hover}", "type": "color" },
+        "text":             { "value": "{semantic.color.interactive.primary-text}",  "type": "color" },
+        "border":           { "value": "none",                                       "type": "other" },
+        "padding-x":        { "value": "{spacing.8}",                                "type": "spacing" },
+        "padding-y":        { "value": "{spacing.4}",                                "type": "spacing" },
+        "border-radius":    { "value": "{border.radius.none}",                       "type": "borderRadius", "description": "AKQA uses sharp corners" },
+        "font":             { "value": "{text.nav}",                                 "type": "typography" },
+        "letter-spacing":   { "value": "{font.letterSpacing.caps}",                  "type": "letterSpacing" }
+      },
+      "secondary": {
+        "background":       { "value": "{semantic.color.interactive.secondary}",        "type": "color" },
+        "background-hover": { "value": "{color.black.DEFAULT}",                          "type": "color" },
+        "text":             { "value": "{semantic.color.interactive.secondary-text}",    "type": "color" },
+        "text-hover":       { "value": "{color.white.DEFAULT}",                          "type": "color" },
+        "border":           { "value": "{semantic.color.interactive.secondary-border}",  "type": "color" },
+        "border-width":     { "value": "{border.width.1}",                               "type": "borderWidth" },
+        "padding-x":        { "value": "{spacing.8}",                                    "type": "spacing" },
+        "padding-y":        { "value": "{spacing.4}",                                    "type": "spacing" },
+        "border-radius":    { "value": "{border.radius.none}",                           "type": "borderRadius" }
+      },
+      "ghost": {
+        "background":       { "value": "{color.transparent}", "type": "color" },
+        "background-hover": { "value": "{color.gray.100}",    "type": "color" },
+        "text":             { "value": "{color.black.DEFAULT}", "type": "color" },
+        "border":           { "value": "none",                 "type": "other" },
+        "padding-x":        { "value": "{spacing.4}",          "type": "spacing" },
+        "padding-y":        { "value": "{spacing.2}",          "type": "spacing" },
+        "border-radius":    { "value": "{border.radius.none}", "type": "borderRadius" }
+      },
+      "size": {
+        "sm": {
+          "padding-x":  { "value": "{spacing.6}",  "type": "spacing" },
+          "padding-y":  { "value": "{spacing.2.5}", "type": "spacing" },
+          "font-size":  { "value": "{font.size.12}", "type": "fontSizes" },
+          "min-height": { "value": "32px",           "type": "sizing" }
+        },
+        "md": {
+          "padding-x":  { "value": "{spacing.8}",  "type": "spacing" },
+          "padding-y":  { "value": "{spacing.4}",   "type": "spacing" },
+          "font-size":  { "value": "{font.size.14}", "type": "fontSizes" },
+          "min-height": { "value": "44px",           "type": "sizing" }
+        },
+        "lg": {
+          "padding-x":  { "value": "{spacing.10}", "type": "spacing" },
+          "padding-y":  { "value": "{spacing.5}",  "type": "spacing" },
+          "font-size":  { "value": "{font.size.16}", "type": "fontSizes" },
+          "min-height": { "value": "56px",           "type": "sizing" }
+        }
+      },
+      "transition": {
+        "duration": { "value": "{duration.normal}", "type": "other" },
+        "easing":   { "value": "{easing.DEFAULT}",  "type": "other" }
+      }
+    }
+  }
+}

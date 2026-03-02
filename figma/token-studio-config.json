@@ -1,0 +1,25 @@
+{
+  "source": "local",
+  "syncProviders": [],
+  "settings": {
+    "uiLanguage": "en",
+    "aliasBaseFontSize": "16",
+    "storeTokenIdInJsonEditor": true,
+    "ignoreFirstPartType": false,
+    "prefixStylesWithTypeName": false
+  },
+  "updatedAt": "2026-03-02T00:00:00.000Z",
+  "version": "91",
+  "tokenSetOrder": [
+    "base/colors",
+    "base/typography",
+    "base/spacing",
+    "base/effects",
+    "semantic/colors",
+    "semantic/typography",
+    "component/button",
+    "component/card",
+    "component/navigation",
+    "component/hero"
+  ]
+}

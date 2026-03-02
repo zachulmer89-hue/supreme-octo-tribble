@@ -1,0 +1,34 @@
+[
+  {
+    "id": "light",
+    "name": "Light",
+    "selectedTokenSets": {
+      "base/colors":         "enabled",
+      "base/typography":     "enabled",
+      "base/spacing":        "enabled",
+      "base/effects":        "enabled",
+      "semantic/colors":     "enabled",
+      "semantic/typography": "enabled",
+      "component/button":    "enabled",
+      "component/card":      "enabled",
+      "component/navigation":"enabled",
+      "component/hero":      "enabled"
+    }
+  },
+  {
+    "id": "dark",
+    "name": "Dark",
+    "selectedTokenSets": {
+      "base/colors":         "enabled",
+      "base/typography":     "enabled",
+      "base/spacing":        "enabled",
+      "base/effects":        "enabled",
+      "semantic/colors":     "enabled",
+      "semantic/typography": "enabled",
+      "component/button":    "enabled",
+      "component/card":      "enabled",
+      "component/navigation":"enabled",
+      "component/hero":      "enabled"
+    }
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "component": {
+    "card": {
+      "background":    { "value": "{color.white.DEFAULT}",  "type": "color" },
+      "border-color":  { "value": "{semantic.color.border.subtle}", "type": "color" },
+      "border-width":  { "value": "{border.width.1}",       "type": "borderWidth" },
+      "border-radius": { "value": "{border.radius.none}",   "type": "borderRadius", "description": "AKQA cards are sharp-cornered" },
+      "shadow":        { "value": "{shadow.none}",          "type": "boxShadow" },
+      "shadow-hover":  { "value": "{shadow.lg}",            "type": "boxShadow" },
+      "padding":       { "value": "{spacing.8}",            "type": "spacing" },
+      "padding-lg":    { "value": "{spacing.12}",           "type": "spacing" },
+      "gap":           { "value": "{spacing.6}",            "type": "spacing" },
+      "transition": {
+        "duration": { "value": "{duration.normal}", "type": "other" },
+        "easing":   { "value": "{easing.DEFAULT}",  "type": "other" }
+      },
+      "work-card": {
+        "aspect-ratio":      { "value": "16/9",              "type": "other", "description": "Case study card image ratio" },
+        "overlay-background":{ "value": "rgba(0,0,0,0.4)",   "type": "color" },
+        "overlay-text":      { "value": "{color.white.DEFAULT}", "type": "color" },
+        "title-font":        { "value": "{text.h4}",         "type": "typography" },
+        "category-font":     { "value": "{text.overline}",   "type": "typography" }
+      }
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "font": {
+    "family": {
+      "display":  { "value": "'Neue Haas Grotesk Display', 'Helvetica Neue', Helvetica, Arial, sans-serif", "type": "fontFamilies", "description": "Display / headline typeface – AKQA primary" },
+      "text":     { "value": "'Neue Haas Grotesk Text', 'Helvetica Neue', Helvetica, Arial, sans-serif", "type": "fontFamilies", "description": "Body / text typeface – AKQA primary" },
+      "mono":     { "value": "'JetBrains Mono', 'Fira Code', 'Courier New', monospace", "type": "fontFamilies", "description": "Monospace – code / data" }
+    },
+    "weight": {
+      "light":    { "value": "300", "type": "fontWeights" },
+      "regular":  { "value": "400", "type": "fontWeights" },
+      "medium":   { "value": "500", "type": "fontWeights" },
+      "semibold": { "value": "600", "type": "fontWeights" },
+      "bold":     { "value": "700", "type": "fontWeights" },
+      "black":    { "value": "900", "type": "fontWeights" }
+    },
+    "size": {
+      "10":  { "value": "10px",  "type": "fontSizes" },
+      "11":  { "value": "11px",  "type": "fontSizes" },
+      "12":  { "value": "12px",  "type": "fontSizes" },
+      "13":  { "value": "13px",  "type": "fontSizes" },
+      "14":  { "value": "14px",  "type": "fontSizes" },
+      "16":  { "value": "16px",  "type": "fontSizes" },
+      "18":  { "value": "18px",  "type": "fontSizes" },
+      "20":  { "value": "20px",  "type": "fontSizes" },
+      "24":  { "value": "24px",  "type": "fontSizes" },
+      "28":  { "value": "28px",  "type": "fontSizes" },
+      "32":  { "value": "32px",  "type": "fontSizes" },
+      "40":  { "value": "40px",  "type": "fontSizes" },
+      "48":  { "value": "48px",  "type": "fontSizes" },
+      "56":  { "value": "56px",  "type": "fontSizes" },
+      "64":  { "value": "64px",  "type": "fontSizes" },
+      "80":  { "value": "80px",  "type": "fontSizes" },
+      "96":  { "value": "96px",  "type": "fontSizes" },
+      "120": { "value": "120px", "type": "fontSizes" },
+      "160": { "value": "160px", "type": "fontSizes" }
+    },
+    "lineHeight": {
+      "none":    { "value": "1",    "type": "lineHeights" },
+      "tight":   { "value": "1.1",  "type": "lineHeights" },
+      "snug":    { "value": "1.2",  "type": "lineHeights" },
+      "normal":  { "value": "1.4",  "type": "lineHeights" },
+      "relaxed": { "value": "1.6",  "type": "lineHeights" },
+      "loose":   { "value": "1.8",  "type": "lineHeights" }
+    },
+    "letterSpacing": {
+      "tighter":  { "value": "-0.04em", "type": "letterSpacing" },
+      "tight":    { "value": "-0.02em", "type": "letterSpacing" },
+      "normal":   { "value": "0em",     "type": "letterSpacing" },
+      "wide":     { "value": "0.04em",  "type": "letterSpacing" },
+      "wider":    { "value": "0.08em",  "type": "letterSpacing" },
+      "widest":   { "value": "0.16em",  "type": "letterSpacing" },
+      "caps":     { "value": "0.12em",  "type": "letterSpacing", "description": "All-caps labels" }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "component": {
+    "nav": {
+      "height":          { "value": "64px",                  "type": "sizing", "description": "Fixed nav bar height" },
+      "height-scrolled": { "value": "56px",                  "type": "sizing", "description": "Compact nav on scroll" },
+      "background":      { "value": "{color.white.DEFAULT}", "type": "color" },
+      "background-dark": { "value": "{color.black.DEFAULT}", "type": "color" },
+      "border-bottom":   { "value": "{semantic.color.border.subtle}", "type": "color" },
+      "padding-x":       { "value": "{grid.margin-lg}",      "type": "spacing" },
+      "logo-width":      { "value": "80px",                  "type": "sizing" },
+      "link": {
+        "font":          { "value": "{text.nav}",              "type": "typography" },
+        "color":         { "value": "{color.black.DEFAULT}",   "type": "color" },
+        "color-hover":   { "value": "{color.gray.500}",        "type": "color" },
+        "color-active":  { "value": "{color.black.DEFAULT}",   "type": "color" },
+        "color-on-dark": { "value": "{color.white.DEFAULT}",   "type": "color" },
+        "gap":           { "value": "{spacing.8}",             "type": "spacing" }
+      },
+      "transition": {
+        "duration": { "value": "{duration.normal}", "type": "other" },
+        "easing":   { "value": "{easing.out}",      "type": "other" }
+      }
+    }
+  }
+}

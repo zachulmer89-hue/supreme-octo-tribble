@@ -1,0 +1,20 @@
+{
+  "component": {
+    "hero": {
+      "min-height":         { "value": "100vh",              "type": "sizing", "description": "Full viewport hero" },
+      "min-height-short":   { "value": "60vh",               "type": "sizing" },
+      "background":         { "value": "{color.black.DEFAULT}", "type": "color", "description": "AKQA homepage hero is dark" },
+      "text-color":         { "value": "{color.white.DEFAULT}", "type": "color" },
+      "padding-top":        { "value": "{spacing.40}",       "type": "spacing" },
+      "padding-bottom":     { "value": "{spacing.32}",       "type": "spacing" },
+      "padding-x":          { "value": "{grid.margin-lg}",   "type": "spacing" },
+      "headline-font":      { "value": "{text.display-xl}",  "type": "typography" },
+      "headline-font-mobile": { "value": "{text.h1}",        "type": "typography" },
+      "subhead-font":       { "value": "{text.body-lg}",     "type": "typography" },
+      "subhead-max-width":  { "value": "640px",              "type": "sizing" },
+      "eyebrow-font":       { "value": "{text.overline}",    "type": "typography" },
+      "eyebrow-color":      { "value": "{color.gray.300}",   "type": "color" },
+      "cta-gap":            { "value": "{spacing.4}",        "type": "spacing" }
+    }
+  }
+}
