@@ -1,0 +1,7 @@
+{
+  "name": "AKQA Component Builder",
+  "id": "akqa-component-builder",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorTypes": ["figma"]
+}

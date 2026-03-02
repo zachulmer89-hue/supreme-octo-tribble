@@ -1,6 +1,51 @@
 # Figma Setup Guide
 
-## Step-by-step: Import the AKQA Design System into your Figma file
+## Option A — Component Builder Plugin (recommended)
+
+Generates all components — Navigation, Hero, Buttons, Cards — **already styled** with
+the resolved design token values. No manual linking required.
+
+### Step 1 — Import the plugin
+
+1. In Figma → **Plugins** menu → **Development** → **Import plugin from manifest…**
+2. Navigate to `figma/plugin/manifest.json` in this repo and select it
+
+### Step 2 — Run it
+
+1. **Plugins** → **Development** → **AKQA Component Builder** → **Run**
+2. The plugin loads fonts, builds all components, and zooms to fit them on a new
+   page called **🧩 AKQA Components**
+
+### What gets created
+
+| Component | Variants |
+|-----------|----------|
+| `Navigation/Light` | Full-width 1440px nav |
+| `Navigation/Dark` | Dark variant instance |
+| `Hero/Default` | 1440×900, dark bg, headline + CTAs |
+| `Button/Primary` | SM / MD / LG |
+| `Button/Secondary` | SM / MD / LG |
+| `Button/Ghost` | SM / MD / LG |
+| `Card/Default` | 400px content card |
+| `Card/Work` | 600×337px case-study card (16:9) |
+
+### Fonts
+
+The plugin tries to load **Neue Haas Grotesk Display / Text** first.
+If your Figma account doesn't have those fonts, it falls back to **Inter** automatically.
+No action needed either way.
+
+### Regenerating after token changes
+
+```bash
+node figma/build-plugin.js   # writes figma/plugin/resolved-tokens.json for inspection
+```
+
+Then re-run the plugin in Figma to rebuild.
+
+---
+
+## Option B — Token Studio sync (styles only)
 
 ---
 
